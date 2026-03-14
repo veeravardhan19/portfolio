@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Portfolio</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+/* Navbar */
+
+header{
+background:#18a1d7;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+/* Profile Section */
+
+.profile{
+text-align:center;
+margin-top:30px;
+}
+
+.profile img{
+width:180px;
+height:180px;
+border-radius:50%;
+border:4px solid #333;
+object-fit:cover;
+}
+
+/* Sections */
+
+section{
+padding:40px;
+text-align:center;
+}
+
+h2{
+color:#333;
+}
+
+/* Skills */
+
+.skill-box{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.skill{
+background:white;
+padding:10px 20px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+/* Projects */
+
+.project{
+background:white;
+margin:10px auto;
+padding:15px;
+width:250px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+/* Contact */
+
+input, textarea{
+width:250px;
+padding:8px;
+margin:5px;
+}
+
+button{
+padding:10px 15px;
+background:#333;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:black;
+}
+
+footer{
+background:#333;
+color:white;
+padding:10px;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>My Portfolio</h1>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- Profile Photo -->
+
+<div class="profile">
+<img src="my photo.png" alt="My Photo">
+<h2>Your Name</h2>
+<p>B.Tech 1st Year Student | Learning Web Development</p>
+</div>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+Hello! My name is Your veeravardhan.  
+I am a B.Tech 1st year student.  
+Currently learning Web Development.  
+I enjoy building simple websites using HTML and CSS.
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2>My Skills</h2>
+
+<div class="skill-box">
+
+<div class="skill">HTML (Beginner)</div>
+<div class="skill">CSS (Beginner)</div>
+<div class="skill">Basic Java</div>
+<div class="skill">Learning JavaScript</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>My Projects</h2>
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>Created a simple portfolio using HTML and CSS.</p>
+</div>
+
+<div class="project">
+<h3>Basic Web Page</h3>
+<p>Designed a simple webpage with headings, images and links.</p>
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Your Email"><br>
+<textarea placeholder="Your Message"></textarea><br>
+
+<button>Send</button>
+
+</section>
+
+<footer>
+<p>© 2026 My Portfolio</p>
+</footer>
+
+</body>
+</html>
